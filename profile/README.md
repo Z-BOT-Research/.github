@@ -45,3 +45,7 @@ Z-BOT is developed by a student research team at Tsinghua University, bringing t
 ## Research Availability
 
 This organization serves as the central hub for Z-BOT research software and approved technical documentation. Ongoing unpublished research and internal implementations are maintained separately.
+
+## Contributing
+
+See our [contribution guidelines](https://github.com/Z-BOT-Research/.github/blob/main/CONTRIBUTING.md) for collaborative development, reproducible experiments, code review and research disclosure practices.
